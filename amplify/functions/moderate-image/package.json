@@ -1,0 +1,11 @@
+{
+    "name": "moderate-image",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "@aws-sdk/client-rekognition": "^3.968.0",
+        "aws-amplify": "^6.15.7",
+        "@aws-amplify/backend": "^1.16.1",
+        "@aws-sdk/client-s3": "^3.968.0"
+    }
+}

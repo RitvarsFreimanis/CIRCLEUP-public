@@ -1,0 +1,16 @@
+{
+  "title": "Deine Gewohnheiten",
+  "viewAll": "Tracker öffnen",
+  "comingUp": "Als Nächstes",
+  "readyCount_one": "{{count}} jetzt möglich",
+  "readyCount_other": "{{count}} jetzt möglich",
+  "readyCount_zero": "{{count}} jetzt möglich",
+  "readyNow": "Check-in jetzt möglich",
+  "nextAt": "Nächster Check-in · {{time}}",
+  "openHint": "Öffne den Tracker, um deine Aktivitäten zu erfassen oder den Rhythmus zu ändern",
+  "empty": "Schaffe Platz für eine kleine, regelmäßige Handlung. Wähle eine Gewohnheit, um hier deine nächsten Check-ins zu sehen.",
+  "chooseHabit": "Gewohnheit wählen",
+  "loading": "Deine Gewohnheiten werden geladen…",
+  "loadError": "Deine Gewohnheiten konnten nicht aktualisiert werden.",
+  "retry": "Erneut versuchen"
+}

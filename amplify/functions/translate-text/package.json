@@ -1,0 +1,9 @@
+{
+    "name": "translate-text",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "@aws-sdk/client-translate": "^3.968.0",
+        "@aws-sdk/client-comprehend": "^3.968.0"
+    }
+}

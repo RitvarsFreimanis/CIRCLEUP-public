@@ -1,0 +1,16 @@
+{
+  "title": "Tavi paradumi",
+  "viewAll": "Atvērt sekotāju",
+  "comingUp": "Kas tālāk?",
+  "readyCount_zero": "{{count}} pieejami tagad",
+  "readyCount_one": "{{count}} pieejams tagad",
+  "readyCount_other": "{{count}} pieejami tagad",
+  "readyNow": "Vari atzīmēt jau tagad",
+  "nextAt": "Nākamā reģistrēšana · {{time}}",
+  "openHint": "Atver sekotāju, lai atzīmētu paveikto vai mainītu biežumu.",
+  "empty": "Atrodi ikdienā vietu nelielai, regulārai darbībai. Izvēlies paradumu, un šeit redzēsi tā nākamos laikus.",
+  "chooseHabit": "Izvēlēties paradumu",
+  "loading": "Ielādē tavus paradumus…",
+  "loadError": "Neizdevās atjaunināt tavus paradumus.",
+  "retry": "Mēģināt vēlreiz"
+}

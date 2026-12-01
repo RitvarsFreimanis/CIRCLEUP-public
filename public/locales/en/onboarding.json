@@ -1,0 +1,50 @@
+{
+  "step1": {
+    "title": "Join the movement!",
+    "imageAltMobile": "Onboarding step 1 mobile",
+    "imageAltDesktop": "Onboarding step 1 desktop"
+  },
+  "step2": {
+    "title": "How it works",
+    "imageAltMobile": "Onboarding step 2 mobile",
+    "imageAltDesktop": "Onboarding step 2 desktop"
+  },
+  "step3": {
+    "title": "Quick setup",
+    "selectInterests": "Select interests",
+    "themes": {
+      "Textile": "Textile",
+      "Packaging": "Packaging",
+      "Food": "Food",
+      "Electronics": "Electronics"
+    },
+    "circularLiving": "I want to live circularly in general"
+  },
+  "step4": {
+    "title": "Select your country",
+    "description": "Select your country so we can show challenges available in your region",
+    "countries": {
+      "United Kingdom": "United Kingdom",
+      "Norway": "Norway",
+      "Germany": "Germany",
+      "Latvia": "Latvia"
+    }
+  },
+  "step5": {
+    "createHouseholdTitle": "Do you want to create a household?",
+    "joinHouseholdTitle": "Join a household?",
+    "createHouseholdDescription": "Create a household to share challenges and tasks with your household members",
+    "joinHouseholdDescription": "You are invited to join a household. By joining you can share challenges and tasks with your household members",
+    "createHousehold": "Yes, create a household",
+    "joinHousehold": "Join a household",
+    "joining": "Joining…",
+    "skip": "Skip for now and do later",
+    "joinedSuccess": "Successfully joined!",
+    "joinFailed": "Failed to join"
+  },
+  "step6": {
+    "title": "All set!",
+    "seeOthers": "See what others are doing",
+    "pickChallenge": "Pick your first challenge"
+  }
+}

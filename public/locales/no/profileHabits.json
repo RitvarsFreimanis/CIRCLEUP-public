@@ -1,0 +1,16 @@
+{
+  "title": "Dine vaner",
+  "viewAll": "Åpne vanesporeren",
+  "comingUp": "Det neste som kommer",
+  "readyCount_one": "{{count}} klar nå",
+  "readyCount_other": "{{count}} klare nå",
+  "readyCount_zero": "{{count}} klare nå",
+  "readyNow": "Klar til innsjekking",
+  "nextAt": "Neste innsjekking · {{time}}",
+  "openHint": "Åpne vanesporeren for å registrere handlingen eller endre hyppigheten.",
+  "empty": "Gjør plass til en liten, regelmessig handling. Velg en vane for å se de neste innsjekkingene dine her.",
+  "chooseHabit": "Velg en vane",
+  "loading": "Laster vanene dine…",
+  "loadError": "Vanene dine kunne ikke oppdateres.",
+  "retry": "Prøv igjen"
+}

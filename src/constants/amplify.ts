@@ -1,0 +1,1 @@
+export const AMPLIFY_LIST_LIMIT = 10_000_000

@@ -1,0 +1,50 @@
+{
+  "step1": {
+    "title": "Mitmachen!",
+    "imageAltMobile": "Onboarding Schritt 1 mobil",
+    "imageAltDesktop": "Onboarding Schritt 1 Desktop"
+  },
+  "step2": {
+    "title": "So funktioniert es",
+    "imageAltMobile": "Onboarding Schritt 2 mobil",
+    "imageAltDesktop": "Onboarding Schritt 2 Desktop"
+  },
+  "step3": {
+    "title": "Schnelle Einrichtung",
+    "selectInterests": "Interessensbereiche auswählen",
+    "themes": {
+      "Textile": "Textilien",
+      "Packaging": "Verpackungen",
+      "Food": "Lebensmittel",
+      "Electronics": "Elektronik"
+    },
+    "circularLiving": "Ich möchte allgemein zirkulärer leben"
+  },
+  "step4": {
+    "title": "Wählen Sie Ihr Land",
+    "description": "Wählen Sie Ihr Land damit wir Ihnen verfügbare Challenges in Ihrer Region anzeigen können.",
+    "countries": {
+      "United Kingdom": "Vereinigtes Königreich",
+      "Norway": "Norwegen",
+      "Germany": "Deutschland",
+      "Latvia": "Lettland"
+    }
+  },
+  "step5": {
+    "createHouseholdTitle": "Möchten Sie einen Haushalt erstellen?",
+    "joinHouseholdTitle": "Haushalt beitreten?",
+    "createHouseholdDescription": "Erstellen Sie einen Haushalt um Challenges und Aufgaben mit Ihren Mitbewohner:innen zu teilen.",
+    "joinHouseholdDescription": "Sie wurden eingeladen einem Haushalt beizutreten. Dadurch können Sie Challenges und Aufgaben mit Ihren Mitbewohner:innen teilen.",
+    "createHousehold": "Ja Haushalt erstellen",
+    "joinHousehold": "Haushalt beitreten",
+    "joining": "Beitreten…",
+    "skip": "Vorerst überspringen und später erledigen",
+    "joinedSuccess": "Erfolgreich beigetreten!",
+    "joinFailed": "Beitreten fehlgeschlagen"
+  },
+  "step6": {
+    "title": "Alles bereit!",
+    "seeOthers": "Sehen Sie was andere tun",
+    "pickChallenge": "Wählen Sie Ihre erste Challenge"
+  }
+}

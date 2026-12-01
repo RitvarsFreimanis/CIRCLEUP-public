@@ -1,0 +1,9 @@
+{
+  "name": "get-user-data",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "aws-amplify": "^6.0.0",
+    "@aws-amplify/backend": "^1.0.0"
+  }
+}

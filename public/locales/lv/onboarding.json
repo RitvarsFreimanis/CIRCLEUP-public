@@ -1,0 +1,50 @@
+{
+  "step1": {
+    "title": "Pievienojies kustībai!",
+    "imageAltMobile": "Onboarding solis 1 mobilajā",
+    "imageAltDesktop": "Onboarding solis 1 datorā"
+  },
+  "step2": {
+    "title": "Kā tas darbojas",
+    "imageAltMobile": "Onboarding solis 2 mobilajā",
+    "imageAltDesktop": "Onboarding solis 2 datorā"
+  },
+  "step3": {
+    "title": "Ātrā iestatīšana",
+    "selectInterests": "Izvēlieties intereses",
+    "themes": {
+      "Textile": "Tekstils",
+      "Packaging": "Iepakojums",
+      "Food": "Pārtika",
+      "Electronics": "Elektronika"
+    },
+    "circularLiving": "Vēlos dzīvot apritīgāk vispārīgi"
+  },
+  "step4": {
+    "title": "Izvēlieties savu valsti",
+    "description": "Izvēlieties savu valsti, lai mēs varētu rādīt izaicinājumus, kas pieejami jūsu reģionā.",
+    "countries": {
+      "United Kingdom": "Apvienotā Karaliste",
+      "Norway": "Norvēģija",
+      "Germany": "Vācija",
+      "Latvia": "Latvija"
+    }
+  },
+  "step5": {
+    "createHouseholdTitle": "Vai vēlaties izveidot mājsaimniecību?",
+    "joinHouseholdTitle": "Pievienoties mājsaimniecībai?",
+    "createHouseholdDescription": "Izveidojiet mājsaimniecību, lai kopīgotu izaicinājumus un uzdevumus ar saviem mājiniekiem.",
+    "joinHouseholdDescription": "Jūs esat uzaicināts pievienoties mājsaimniecībai. Pievienojoties, varēsiet kopīgot izaicinājumus un uzdevumus ar saviem mājiniekiem.",
+    "createHousehold": "Jā, izveidot mājsaimniecību",
+    "joinHousehold": "Pievienoties mājsaimniecībai",
+    "joining": "Notiek pievienošanās…",
+    "skip": "Izlaist pagaidām un darīt vēlāk",
+    "joinedSuccess": "Veiksmīgi pievienojies!",
+    "joinFailed": "Neizdevās pievienoties"
+  },
+  "step6": {
+    "title": "Viss ir gatavs!",
+    "seeOthers": "Skatīt, ko dara citi",
+    "pickChallenge": "Izvēlieties savu pirmo izaicinājumu"
+  }
+}

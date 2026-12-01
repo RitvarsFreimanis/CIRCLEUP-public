@@ -1,0 +1,50 @@
+{
+  "step1": {
+    "title": "Bli med i bevegelsen!",
+    "imageAltMobile": "Onboarding steg 1 mobil",
+    "imageAltDesktop": "Onboarding steg 1 desktop"
+  },
+  "step2": {
+    "title": "Slik fungerer det",
+    "imageAltMobile": "Onboarding steg 2 mobil",
+    "imageAltDesktop": "Onboarding steg 2 desktop"
+  },
+  "step3": {
+    "title": "Rask oppsett",
+    "selectInterests": "Velg interesser",
+    "themes": {
+      "Textile": "Tekstil",
+      "Packaging": "Emballasje",
+      "Food": "Mat",
+      "Electronics": "Elektronikk"
+    },
+    "circularLiving": "Jeg vil leve mer sirkulært generelt"
+  },
+  "step4": {
+    "title": "Velg ditt land",
+    "description": "Velg ditt land slik at vi kan vise utfordringer som er tilgjengelige i ditt område",
+    "countries": {
+      "United Kingdom": "Storbritannia",
+      "Norway": "Norge",
+      "Germany": "Tyskland",
+      "Latvia": "Latvia"
+    }
+  },
+  "step5": {
+    "createHouseholdTitle": "Vil du opprette en husholdning?",
+    "joinHouseholdTitle": "Bli med i en husholdning?",
+    "createHouseholdDescription": "Opprett en husholdning for å dele utfordringer og oppgaver med husholdningsmedlemmene dine",
+    "joinHouseholdDescription": "Du er invitert til å bli med i en husholdning. Ved å bli med kan du dele utfordringer og oppgaver med husholdningsmedlemmene dine",
+    "createHousehold": "Ja opprett en husholdning",
+    "joinHousehold": "Bli med i en husholdning",
+    "joining": "Blir med…",
+    "skip": "Hopp over for nå og gjør det senere",
+    "joinedSuccess": "Vellykket tilkoblet!",
+    "joinFailed": "Kunne ikke bli med"
+  },
+  "step6": {
+    "title": "Alt klart!",
+    "seeOthers": "Se hva andre gjør",
+    "pickChallenge": "Velg din første utfordring"
+  }
+}

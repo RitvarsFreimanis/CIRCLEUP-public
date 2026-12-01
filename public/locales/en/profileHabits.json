@@ -1,0 +1,16 @@
+{
+  "title": "Your habits",
+  "viewAll": "Open tracker",
+  "comingUp": "Coming up next",
+  "readyCount_one": "{{count}} ready now",
+  "readyCount_other": "{{count}} ready now",
+  "readyCount_zero": "{{count}} ready now",
+  "readyNow": "Ready to check in",
+  "nextAt": "Next check-in · {{time}}",
+  "openHint": "Open the tracker to record your action or change its frequency.",
+  "empty": "Make room for a small, regular action. Choose a habit to see your next check-ins here.",
+  "chooseHabit": "Choose a habit",
+  "loading": "Loading your habits…",
+  "loadError": "Your habits could not be refreshed.",
+  "retry": "Try again"
+}

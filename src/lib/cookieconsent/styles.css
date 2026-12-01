@@ -1,0 +1,85 @@
+#cc-main {
+  --cc-btn-primary-bg: var(--accent);
+  --cc-btn-primary-text: oklch(0.5191 0.0897 186.71);
+  --cc-btn-primary-hover-bg: var(--primary-muted);
+  --cc-btn-primary-hover-text: oklch(0.5191 0.0897 186.71);
+  --cc-btn-primary-border-color: transparent;
+
+  --cc-btn-secondary-bg: transparent;
+  --cc-btn-secondary-text: var(--grey);
+  --cc-btn-secondary-hover-bg: oklch(0.9067 0.1912 113.81 / 10%);
+  --cc-btn-secondary-hover-text: var(--grey);
+  --cc-btn-secondary-border-color: var(--accent);
+
+  --cc-bg: var(--background);
+  --cc-primary-color: var(--foreground);
+  --cc-secondary-color: var(--muted-foreground);
+
+  --cc-btn-border-radius: var(--radius);
+  --cc-modal-border-radius: var(--radius);
+  --cc-cookie-category-block-bg: var(--muted);
+
+  --cc-toggle-on-bg: var(--primary);
+  --cc-toggle-off-bg: var(--border);
+  --cc-toggle-readonly-bg: var(--muted-foreground);
+
+  --cc-link-color: var(--primary);
+
+  --cc-separator-border-color: var(--border);
+
+  --cc-section-border: var(--border);
+
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+#cc-main .cm {
+  box-shadow: var(--shadow-7);
+}
+
+#cc-main .pm {
+  box-shadow: var(--shadow-4);
+}
+
+#cc-main .cm__btn,
+#cc-main .pm__btn {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#cc-main .cm__btn[data-role='all'],
+#cc-main .cm__btn[data-role='necessary'],
+#cc-main .pm__btn[data-role='all'],
+#cc-main .pm__btn[data-role='necessary'] {
+  border: 1px solid transparent;
+  color: oklch(0.5191 0.0897 186.71) !important;
+}
+
+#cc-main .cm__btn[data-role='all']:hover,
+#cc-main .cm__btn[data-role='necessary']:hover,
+#cc-main .pm__btn[data-role='all']:hover,
+#cc-main .pm__btn[data-role='necessary']:hover {
+  box-shadow: var(--shadow-2);
+}
+
+#cc-main .cm__btn--secondary,
+#cc-main .pm__btn--secondary {
+  border: 1px solid var(--accent);
+}
+
+#cc-main .cm__title,
+#cc-main .pm__title {
+  font-weight: 700;
+}
+
+#cc-main .pm__section--toggle .pm__section-desc-wrapper {
+  border-radius: calc(var(--radius) - 2px);
+}
+
+@media (max-width: 640px) {
+  #cc-main .cm {
+    max-width: calc(100% - 2rem);
+    margin: 0 1rem 1rem;
+  }
+}
